@@ -1,0 +1,37 @@
+name: drink_catalogue_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Package Wajib untuk Aplikasi Anda
+  provider: ^6.0.0
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+  
+  # Icon bawaan
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# ... kode di atasnya tetap sama ...
+
+flutter:
+  uses-material-design: true
+
+  # Perhatikan spasi di bawah ini (sangat sensitif)
+  assets:
+    - assets/images/OIP.jpeg
+    - assets/images/OIP (1).jpeg
+    - assets/images/jus-alpukat-tanpa-blender.webp
+    - assets/images/10-manfaat-jus-melon-untuk-kesehatan-tubuh.jpg
+    
